@@ -1,0 +1,11 @@
+[05-Aug-2025 18:36:15 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 2621440 bytes) in /home/dithetoc/roia.theitmogul.com/wp-content/themes/astra/inc/core/common-functions.php on line 574
+[03-Sep-2025 14:25:37 UTC] PHP Warning:  Undefined array key "meta_query" in /home/dithetoc/roia.theitmogul.com/wp-content/themes/astra/functions.php on line 239
+[03-Sep-2025 14:25:43 UTC] PHP Warning:  Undefined array key "meta_query" in /home/dithetoc/roia.theitmogul.com/wp-content/themes/astra/functions.php on line 239
+[03-Sep-2025 14:29:19 UTC] PHP Warning:  Undefined array key 1 in /home/dithetoc/roia.theitmogul.com/wp-includes/class-wp-query.php on line 3733
+[03-Sep-2025 14:29:19 UTC] PHP Warning:  Undefined array key 2 in /home/dithetoc/roia.theitmogul.com/wp-includes/class-wp-query.php on line 3733
+[03-Sep-2025 14:29:19 UTC] PHP Warning:  Undefined array key 3 in /home/dithetoc/roia.theitmogul.com/wp-includes/class-wp-query.php on line 3733
+[03-Sep-2025 14:29:19 UTC] PHP Warning:  Undefined array key 4 in /home/dithetoc/roia.theitmogul.com/wp-includes/class-wp-query.php on line 3733
+[03-Sep-2025 14:29:19 UTC] PHP Warning:  Undefined array key 5 in /home/dithetoc/roia.theitmogul.com/wp-includes/class-wp-query.php on line 3733
+[03-Sep-2025 14:29:19 UTC] PHP Warning:  Undefined array key 6 in /home/dithetoc/roia.theitmogul.com/wp-includes/class-wp-query.php on line 3733
+[03-Sep-2025 14:29:19 UTC] PHP Warning:  Attempt to read property "ID" on null in /home/dithetoc/roia.theitmogul.com/wp-content/plugins/elementor/includes/frontend.php on line 1469
+[03-Sep-2025 14:29:19 UTC] PHP Warning:  Attempt to read property "post_excerpt" on null in /home/dithetoc/roia.theitmogul.com/wp-content/plugins/elementor/includes/frontend.php on line 1471

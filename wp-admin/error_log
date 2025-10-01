@@ -1,0 +1,7 @@
+[17-Mar-2025 16:07:08 UTC] PHP Parse error:  syntax error, unexpected '<', expecting end of file in /home/dithetoc/roiatembo.dithetocreche.com/wp-content/themes/astra/functions.php on line 214
+[25-Aug-2025 13:52:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 2621440 bytes) in /home/dithetoc/roia.theitmogul.com/wp-content/plugins/elementor-pro/license/updater.php on line 34
+[02-Sep-2025 08:15:19 UTC] PHP Warning:  Undefined array key "tags" in /home/dithetoc/roia.theitmogul.com/wp-content/plugins/elementor/core/page-assets/data-managers/font-icon-svg/font-awesome.php on line 45
+[02-Sep-2025 08:15:19 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/dithetoc/roia.theitmogul.com/wp-content/plugins/elementor/core/page-assets/data-managers/font-icon-svg/font-awesome.php on line 48
+[02-Sep-2025 08:15:19 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/dithetoc/roia.theitmogul.com/wp-content/plugins/elementor/core/page-assets/data-managers/font-icon-svg/font-awesome.php on line 49
+[02-Sep-2025 08:15:19 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/dithetoc/roia.theitmogul.com/wp-content/plugins/elementor/core/page-assets/data-managers/font-icon-svg/font-awesome.php on line 50
+[03-Sep-2025 10:56:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 5242880 bytes) in /home/dithetoc/roia.theitmogul.com/wp-admin/includes/template.php on line 669
